@@ -1,22 +1,13 @@
 # my-ai-plugins
-My personal AI skills, plugins, and developer tools
-{
-  "name": "my-ai-plugins",
-  "owner": {
-    "name": "My AI Workspace"
-  },
-  "plugins": [
-    {
-      "name": "developer-assistant",
-      "source": "./developer-assistant",
-      "description": "AI development assistant for coding, debugging and testing."
-    }
-  ]
-}
-{
-  "name": "my-ai-plugins",
-  "owner": {
-    "name": "My AI Workspace"
-  },
-  "plugins": []
-}
+
+My personal AI skills, plugins, and developer tools.
+
+## Available plugins
+
+### developer-assistant
+An AI development assistant for coding, debugging, testing, and documentation.
+
+## Installation
+
+Add this repository as a Claude Code plugin marketplace.
+
