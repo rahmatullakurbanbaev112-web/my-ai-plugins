@@ -1,6 +1,13 @@
-developer-assistant/.claude-plugin/plugin.json
 {
-  "name": "developer-assistant",
-  "description": "A development assistant for coding, debugging, testing, and documentation.",
-  "version": "1.0.0"
+  "name": "my-ai-plugins",
+  "owner": {
+    "name": "My AI Workspace"
+  },
+  "plugins": [
+    {
+      "name": "developer-assistant",
+      "source": "./developer-assistant",
+      "description": "AI development assistant for coding, debugging and testing."
+    }
+  ]
 }
