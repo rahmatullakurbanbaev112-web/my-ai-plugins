@@ -1,5 +1,7 @@
-{
-  "name": "developer-assistant",
-  "description": "A development assistant for coding, debugging, testing, and documentation.",
-  "version": "1.0.0"
-}
+---
+name: code-review
+description: Review code for bugs, security issues, and maintainability.
+---
+
+# Code Review
+
